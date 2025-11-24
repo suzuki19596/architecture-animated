@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>建築設計事務所 | ARCHITECT STUDIO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ローディング画面（ミニマリスト） -->
+    <div class="minimal-loader">
+        <div class="loader-lines">
+            <div class="loader-line"></div>
+            <div class="loader-line"></div>
+            <div class="loader-line"></div>
+            <div class="loader-line"></div>
+        </div>
+    </div>
+
+    <!-- グリッド背景 -->
+    <div class="grid-overlay">
+        <svg class="grid-lines" width="100%" height="100%">
+            <defs>
+                <pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse">
+                    <path d="M 100 0 L 0 0 0 100" fill="none" stroke="rgba(0,0,0,0.03)" stroke-width="1"/>
+                </pattern>
+            </defs>
+            <rect width="100%" height="100%" fill="url(#grid)" />
+        </svg>
+    </div>
+    <!-- ヘッダー -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">ARCHITECT STUDIO</div>
+                <nav class="nav">
+                    <a href="#hero">HOME</a>
+                    <a href="#concept">CONCEPT</a>
+                    <a href="#works">WORKS</a>
+                    <a href="#service">SERVICE</a>
+                    <a href="#contact">CONTACT</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- ヒーローセクション -->
+    <section id="hero" class="hero">
+        <!-- 装飾ライン -->
+        <div class="hero-lines">
+            <div class="h-line h-line-1"></div>
+            <div class="h-line h-line-2"></div>
+            <div class="v-line v-line-1"></div>
+            <div class="v-line v-line-2"></div>
+        </div>
+        <div class="hero-slider">
+            <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920')">
+                <div class="hero-overlay"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-subtitle fade-in" style="animation-delay: 0.3s">Architecture Design Studio</div>
+                <h1 class="hero-title">
+                    <span class="line fade-in" style="animation-delay: 0.5s">空間に</span>
+                    <span class="line fade-in" style="animation-delay: 0.7s">価値を創造する</span>
+                </h1>
+                <p class="hero-description fade-in" style="animation-delay: 0.9s">
+                    美しさと機能性を兼ね備えた建築デザインで<br>
+                    人々の暮らしを豊かにする空間を創り出します
+                </p>
+                <div class="hero-cta fade-in" style="animation-delay: 1.1s">
+                    <a href="#works" class="btn-line">OUR WORKS</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <span>SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- コンセプトセクション -->
+    <section id="concept" class="concept">
+        <div class="container">
+            <div class="concept-grid">
+                <div class="concept-text reveal-left">
+                    <div class="section-label">CONCEPT</div>
+                    <h2 class="section-title">建築に込める想い</h2>
+                    <div class="concept-description">
+                        <p>
+                            私たちは、建築を通じて人々の暮らしに寄り添い、
+                            心地よい空間を創造することを使命としています。
+                        </p>
+                        <p>
+                            機能性、デザイン性、そして環境への配慮を
+                            バランス良く融合させることで、
+                            時を経ても色褪せない価値ある建築を生み出します。
+                        </p>
+                        <p>
+                            お客様の想いを形にし、
+                            次世代に誇れる建築を共に創り上げていきます。
+                        </p>
+                    </div>
+                </div>
+                <div class="concept-image reveal-right">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800" alt="設計風景">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 実績セクション -->
+    <section id="works" class="works">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label reveal-fade">WORKS</div>
+                <h2 class="section-title reveal-fade">施工実績</h2>
+            </div>
+            <div class="works-grid">
+                <div class="work-item reveal-scale">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=800" alt="住宅設計">
+                        <div class="work-overlay">
+                            <div class="work-category">RESIDENTIAL</div>
+                            <h3 class="work-title">モダン住宅</h3>
+                            <p class="work-location">東京都世田谷区</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item reveal-scale" style="animation-delay: 0.2s">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=800" alt="商業施設">
+                        <div class="work-overlay">
+                            <div class="work-category">COMMERCIAL</div>
+                            <h3 class="work-title">複合商業施設</h3>
+                            <p class="work-location">神奈川県横浜市</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item reveal-scale" style="animation-delay: 0.4s">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800" alt="オフィスビル">
+                        <div class="work-overlay">
+                            <div class="work-category">OFFICE</div>
+                            <h3 class="work-title">オフィスビル</h3>
+                            <p class="work-location">東京都港区</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="work-item reveal-scale" style="animation-delay: 0.6s">
+                    <div class="work-image">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800" alt="カフェ">
+                        <div class="work-overlay">
+                            <div class="work-category">CAFE</div>
+                            <h3 class="work-title">コンセプトカフェ</h3>
+                            <p class="work-location">東京都渋谷区</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- サービスセクション -->
+    <section id="service" class="service">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-label reveal-fade">SERVICE</div>
+                <h2 class="section-title reveal-fade">提供サービス</h2>
+            </div>
+            <div class="service-list">
+                <div class="service-item reveal-slide">
+                    <div class="service-number">01</div>
+                    <div class="service-content">
+                        <h3>建築設計</h3>
+                        <p>住宅、商業施設、オフィスなど、あらゆる建築物の設計を承ります。お客様のニーズに合わせた最適なプランをご提案いたします。</p>
+                    </div>
+                </div>
+                <div class="service-item reveal-slide" style="animation-delay: 0.2s">
+                    <div class="service-number">02</div>
+                    <div class="service-content">
+                        <h3>インテリアデザイン</h3>
+                        <p>空間の雰囲気を演出するインテリアデザイン。家具の配置から照明計画まで、トータルでご提案いたします。</p>
+                    </div>
+                </div>
+                <div class="service-item reveal-slide" style="animation-delay: 0.4s">
+                    <div class="service-number">03</div>
+                    <div class="service-content">
+                        <h3>リノベーション</h3>
+                        <p>既存建物の価値を最大限に引き出すリノベーション。新築同様の快適性を実現いたします。</p>
+                    </div>
+                </div>
+                <div class="service-item reveal-slide" style="animation-delay: 0.6s">
+                    <div class="service-number">04</div>
+                    <div class="service-content">
+                        <h3>施工管理</h3>
+                        <p>設計から施工完了まで、一貫した管理体制で品質の高い建築をお届けいたします。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- お問い合わせセクション -->
+    <section id="contact" class="contact">
+        <div class="contact-bg"></div>
+        <div class="container">
+            <div class="contact-content">
+                <div class="section-header">
+                    <div class="section-label reveal-fade">CONTACT</div>
+                    <h2 class="section-title reveal-fade">お問い合わせ</h2>
+                    <p class="section-description reveal-fade">
+                        建築に関するご相談は、お気軽にお問い合わせください<br>
+                        無料相談も承っております
+                    </p>
+                </div>
+                <form class="contact-form reveal-fade">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label>お名前</label>
+                            <input type="text" required>
+                        </div>
+                        <div class="form-group">
+                            <label>メールアドレス</label>
+                            <input type="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label>電話番号</label>
+                            <input type="tel">
+                        </div>
+                        <div class="form-group">
+                            <label>ご相談内容</label>
+                            <select>
+                                <option>新築住宅</option>
+                                <option>商業施設</option>
+                                <option>リノベーション</option>
+                                <option>その他</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>メッセージ</label>
+                        <textarea rows="6" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        <span>送信する</span>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                            <polyline points="12 5 19 12 12 19"></polyline>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="footer-logo">ARCHITECT STUDIO</div>
+                    <p class="footer-address">
+                        〒150-0000<br>
+                        東京都渋谷区〇〇 1-2-3<br>
+                        TEL: 03-1234-5678<br>
+                        EMAIL: info@architect-studio.com
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>MENU</h4>
+                        <a href="#concept">Concept</a>
+                        <a href="#works">Works</a>
+                        <a href="#service">Service</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>INFO</h4>
+                        <a href="#">会社概要</a>
+                        <a href="#">採用情報</a>
+                        <a href="#">プライバシーポリシー</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Architect Studio. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
